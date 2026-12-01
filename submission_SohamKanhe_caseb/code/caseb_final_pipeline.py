@@ -26,7 +26,16 @@ REQUIRED_FILES = [
 
 def resolve_input_dir() -> Path:
     """Locate the directory containing the 5 raw CSV files."""
-    for folder in [Path("."), Path("input_data"), Path("../input_data"), Path("/content")]:
+    script_root = Path(__file__).resolve().parents[2]
+    candidates = [
+        Path("."),
+        Path("input_data"),
+        Path("../input_data"),
+        Path("../../input_data"),
+        script_root / "input_data",
+        Path("/content"),
+    ]
+    for folder in candidates:
         if all((folder / f).exists() for f in REQUIRED_FILES):
             return folder.resolve()
     raise FileNotFoundError(
