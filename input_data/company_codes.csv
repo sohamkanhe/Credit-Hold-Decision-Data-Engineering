@@ -1,0 +1,11 @@
+company_code,entity_name,country,local_currency,segment,region,source_erp
+US01,Electrical Americas - US Operations,US,USD,Electrical Americas,Americas,SAP
+CA01,Electrical Americas - Canada,CA,CAD,Electrical Americas,Americas,SAP
+IE01,Electrical Global - Ireland,IE,EUR,Electrical Global,EMEA,SAP
+IN01,Electrical Global - India,IN,INR,Electrical Global,APAC,SAP
+CN01,Electrical Global - China,CN,CNY,Electrical Global,APAC,SAP
+US02,Aerospace - US,US,USD,Aerospace,Americas,ORACLE
+GB01,Aerospace - United Kingdom,GB,GBP,Aerospace,EMEA,ORACLE
+MX01,Vehicle - Mexico,MX,MXN,Vehicle,Americas,ORACLE
+BR01,Vehicle - Brazil,BR,BRL,Vehicle,Americas,ORACLE
+DE01,eMobility - Germany,DE,EUR,eMobility,EMEA,SAP

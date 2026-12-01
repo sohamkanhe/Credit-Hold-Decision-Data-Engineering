@@ -1,0 +1,135 @@
+customer_id,customer_name,country,region,customer_segment,payment_terms,credit_limit_usd,status
+C200001,Ironbridge Hyperscale Ltda.,BR,Americas,Data Center,NT90,160000,Active
+C200002,Sterling Marine PLC,GB,EMEA,Distributor,NT60,2910000,Active
+C200003,Orion Utility Pvt. Ltd.,IN,APAC,Distributor,NT60,320000,Active
+C200004,"Apex Energy Co., Ltd.",CN,Asia,Distributor,NT60,350000,Active
+C200005,Silverline Rail Pvt Ltd,IN,APAC,Aerospace OEM,NT90,940000,Active
+C200006,Keystone Construction Inc.,US,Americas,Data Center,NT45,1560000,Active
+C200007,Ironbridge Mining Pvt Ltd,IN,Asia,Industrial OEM,NT45,2770000,Active
+C200008,Jinlong Power Pvt. Ltd.,IN,APAC,Commercial Building,NT90,2450000,Active
+C200009,Silverline Marine PLC,GB,E.M.E.A,Industrial OEM,NT30,110000,Active
+C200010,Thames Motors Pvt. Ltd.,IN,APAC,Commercial Building,NT90,2070000,Active
+C200011,Summit Distribution Ltd.,IE,EMEA,Distributor,NT60,1600000,Active
+C200012,Crescent Build Inc.,US,Americas,Data Center,NT60,210000,Active
+C200013,Granite Motors Ltd.,CA,AMER,Industrial OEM,NT30,2240000,Active
+C200014,Bharat Hyperscale Ltd.,GB,Europe,Commercial Building,NT60,2480000,Active
+C200015,Summit Data Systems Ltd.,GB,EMEA,Commercial Building,NT60,2720000,Active
+C200016,Falcon Health Ltda.,BR,AMER,Automotive OEM,NT90,330000,Active
+C200017,Crescent Hyperscale AG,DE,EMEA,Industrial OEM,NT60,2440000,Active
+C200018,Precision Solar Ltd.,IE,EMEA,Automotive OEM,NT45,930000,Active
+C200019,Summit Data Systems Inc.,US,Americas,Distributor,NT60,1690000,Active
+C200020,"Shree Ganesh Grid Co., Ltd.",CN,APAC,Utility,,370000,Active
+C200021,Aztec Industrial Ltd.,GB,EMEA,Aerospace OEM,NT30,1080000,Active
+C200022,Aztec Motors S.A. de C.V.,MX,Americas,Aerospace OEM,NT60,1360000,Active
+C200023,Huaxin Data Systems AG,DE,EMEA,Aerospace OEM,NT30,2020000,Active
+C200024,Huaxin Infra Pvt. Ltd.,IN,APAC,Automotive OEM,NT30,1670000,Active
+C200025,Aztec Distribution Inc.,CA,Americas,Industrial OEM,,1390000,Active
+C200026,Northstar Hyperscale Ltda.,BR,Americas,Automotive OEM,NT30,2320000,Active
+C200027,Nordic Motors Ltd.,GB,EMEA,Commercial Building,NT30,1150000,Active
+C200028,Keystone Grid Ltd.,IE,EMEA,Aerospace OEM,NT30,1750000,Active
+C200029,Vertex Distribution Pvt Ltd,IN,APAC,Aerospace OEM,NT60,1990000,Active
+C200030,Summit Marine Ltda.,BR,North America,Data Center,NT90,1250000,Active
+C200031,Orion Solar PLC,GB,EMEA,Industrial OEM,NT30,280000,Active
+C200032,Sterling Data Systems Ltd.,CA,Americas,Commercial Building,NT45,1240000,Active
+C200033,Silverline Construction Pvt. Ltd.,IN,APAC,Automotive OEM,NT30,2060000,Active
+C200034,"Rhein Power Co., Ltd.",CN,APAC,Commercial Building,,1350000,Active
+C200035,Jinlong Build Ltda.,BR,americas,Aerospace OEM,NT90,1220000,Active
+C200036,Huaxin Utility Pvt. Ltd.,IN,APAC,Utility,NT90,2140000,Active
+C200037,"Meridian Distribution Co., Ltd.",CN,APAC,Commercial Building,NT90,630000,Active
+C200038,Rhein Rail S.A. de C.V.,MX,North America,Utility,NT45,-1,Active
+C200039,Vertex Water Inc.,CA,americas,Aerospace OEM,NT30,1650000,Active
+C200040,Redwood Motors S.A. de C.V.,MX,Americas,Commercial Building,NT90,640000,Active
+C200041,Northstar Transit S.A. de C.V.,MX,Americas,Distributor,NT60,2710000,Active
+C200042,"Crescent Aero Co., Ltd.",CN,Asia,Industrial OEM,NT30,2070000,Active
+C200043,Huaxin Industrial Pvt. Ltd.,IN,APAC,Aerospace OEM,NT90,520000,Active
+C200044,Shree Ganesh Distribution Pvt Ltd,IN,APAC,Data Center,NT30,2400000,Active
+C200045,Orion Aero Inc.,CA,americas,Data Center,NT30,2470000,Active
+C200046,Bluewater Construction S.A. de C.V.,MX,Americas,Commercial Building,NT60,500000,Active
+C200047,Allied Distribution Ltda.,BR,AMER,Commercial Building,NT45,1320000,Active
+C200048,"Ironbridge Rail Co., Ltd.",CN,Asia,Commercial Building,NT30,860000,Active
+C200049,Granite Data Systems GmbH,DE,EMEA,Aerospace OEM,NT60,2040000,Active
+C200050,Atlas Rail GmbH,DE,EMEA,Automotive OEM,NT30,1320000,Active
+C200051,Unified Water S.A. de C.V.,MX,AMER,Commercial Building,NT45,290000,Active
+C200052,"Sterling Grid Co., Ltd.",CN,APAC,Distributor,NT60,1840000,Active
+C200053,Precision Motors Inc.,CA,Americas,Aerospace OEM,NT60,2600000,Active
+C200054,Pioneer Power S.A. de C.V.,MX,Americas,Aerospace OEM,NT45,80000,Active
+C200055,Allied Mining Ltd.,IE,EMEA,Industrial OEM,NT45,520000,Active
+C200056,Allied Transit AG,DE,EMEA,Utility,NT60,0,Active
+C200057,Summit Solar Ltd.,GB,EMEA,Distributor,NT60,1440000,Active
+C200058,Aztec Build S.A. de C.V.,MX,Americas,Distributor,NT60,2870000,Active
+C200059,Precision Mining Pvt. Ltd.,IN,APAC,Aerospace OEM,NT45,1590000,Active
+C200060,Precision Mining Ltda.,BR,Americas,Automotive OEM,,710000,Active
+C200061,"Orion Energy Co., Ltd.",CN,APAC,Automotive OEM,NT90,890000,Active
+C200062,Meridian Health AG,DE,Europe,Commercial Building,NT45,1260000,Active
+C200063,Shree Ganesh Motors S.A. de C.V.,MX,Americas,Industrial OEM,NT90,880000,Active
+C200064,Andes Energy Inc.,CA,Americas,Data Center,NT30,850000,Active
+C200065,Lakshmi Marine Inc.,CA,Americas,Data Center,NT60,1110000,Active
+C200066,Andes Transit GmbH,DE,EMEA,Utility,NT30,2780000,Active
+C200067,Precision Utility GmbH,DE,EMEA,Industrial OEM,NT90,2030000,Active
+C200068,Andes Aero GmbH,DE,EMEA,Distributor,NT60,2840000,Active
+C200069,"Aztec Health Co., Ltd.",CN,Asia Pacific,Aerospace OEM,NT60,500000,Active
+C200070,Apex Water AG,DE,EMEA,Utility,,2960000,Active
+C200071,Rhein Utility S.A. de C.V.,MX,Americas,Aerospace OEM,NT30,2050000,Active
+C200072,Atlas Transit Ltd.,GB,EMEA,Automotive OEM,NT30,1070000,Active
+C200073,Crescent Utility Ltd.,CA,Americas,Distributor,NT60,960000,Active
+C200074,Thames Utility Inc.,US,Americas,Data Center,NT90,1130000,Active
+C200075,Lakshmi Rail Ltd.,IE,EMEA,Utility,NT45,2410000,Active
+C200076,Apex Construction Ltd.,IE,Europe,Commercial Building,NT60,140000,Active
+C200077,Bluewater Solar Ltd.,IE,E.M.E.A,Automotive OEM,NT90,150000,Active
+C200078,Lakshmi Water LLC,US,Americas,Aerospace OEM,NT90,430000,Active
+C200079,"Bharat Solar Co., Ltd.",CN,APAC,Automotive OEM,NT45,1230000,Active
+C200080,Shree Ganesh Water Pvt. Ltd.,IN,APAC,Utility,NT45,2970000,Active
+C200081,Granite Marine Pvt. Ltd.,IN,APAC,Commercial Building,,1750000,Active
+C200082,Silverline Aero Ltda.,BR,North America,Utility,NT60,1450000,Active
+C200083,Andes Industrial LLC,US,Americas,Distributor,NT60,250000,Active
+C200084,Summit Motors AG,DE,E.M.E.A,Aerospace OEM,NT45,2340000,Active
+C200085,Sterling Data Systems Inc.,US,Americas,Commercial Building,NT45,940000,Active
+C200086,Silverline Construction Pvt Ltd,IN,APAC,Industrial OEM,NT45,1620000,Active
+C200087,Silverline Construction Ltd.,CA,Americas,Distributor,NT60,680000,Active
+C200088,Precision Health S.A. de C.V.,MX,Americas,Commercial Building,NT30,1080000,Active
+C200089,Nordic Power Inc.,CA,Americas,Automotive OEM,,2920000,Active
+C200090,Aztec Data Systems S.A. de C.V.,MX,Americas,Automotive OEM,,1660000,Active
+C200091,Redwood Build Inc.,US,Americas,Industrial OEM,NT60,2440000,Active
+C200092,Precision Rail Ltda.,BR,North America,Distributor,NT60,1530000,Active
+C200093,Aztec Grid Pvt Ltd,IN,APAC,Commercial Building,NT45,340000,Active
+C200094,Thames Utility S.A. de C.V.,MX,Americas,Automotive OEM,NT60,1380000,Active
+C200095,Keystone Water S.A. de C.V.,MX,Americas,Commercial Building,NT60,2330000,Active
+C200096,Thames Data Systems Pvt. Ltd.,IN,APAC,Industrial OEM,NT30,900000,Active
+C200097,Pioneer Water Ltd.,GB,EMEA,Commercial Building,NT90,1240000,Active
+C200098,Unified Water LLC,US,Americas,Data Center,NT90,560000,Active
+C200099,Keystone Grid S.A. de C.V.,MX,americas,Aerospace OEM,NT30,2410000,Active
+C200100,Andes Health Pvt Ltd,IN,APAC,Aerospace OEM,NT30,1720000,Active
+C200101,Northstar Hyperscale Pvt Ltd,IN,APAC,Automotive OEM,NT30,780000,Active
+C200102,Sterling Transit GmbH,DE,EMEA,Distributor,NT60,2030000,Active
+C200103,Allied Transit Ltd.,GB,E.M.E.A,Automotive OEM,NT30,1240000,Active
+C200104,Redwood Motors Ltda.,BR,Americas,Industrial OEM,NT60,1190000,Active
+C200105,Orion Power Ltd.,GB,Europe,Utility,NT60,2300000,Active
+C200106,"Redwood Distribution Co., Ltd.",CN,APAC,Industrial OEM,NT90,2200000,Active
+C200107,Redwood Distribution LLC,US,Americas,Utility,NT45,580000,Active
+C200108,Meridian Grid Ltda.,BR,Americas,Commercial Building,NT45,140000,Active
+C200109,Silverline Infra Pvt Ltd,IN,APAC,Distributor,NT60,1350000,Active
+C200110,Atlas Transit Inc.,CA,Americas,Distributor,NT60,2020000,Active
+C200111,Thames Health Ltd.,CA,americas,Commercial Building,NT90,1070000,Active
+C200112,Andes Utility Ltda.,BR,Americas,Industrial OEM,NT30,2600000,Active
+C200113,Crescent Solar Ltd.,IE,EMEA,Data Center,NT60,140000,Active
+C200114,Falcon Mining S.A. de C.V.,MX,Americas,Distributor,NT60,1030000,Active
+C200115,Silverline Rail GmbH,DE,Europe,Data Center,NT45,120000,Active
+C200116,Bluewater Energy PLC,GB,EMEA,Industrial OEM,NT45,2240000,Active
+C200117,Bharat Industrial S.A. de C.V.,MX,Americas,Utility,NT90,2540000,Active
+C200118,Allied Grid PLC,GB,EMEA,Industrial OEM,NT90,-50000,Active
+C200119,"Allied Distribution Co., Ltd.",CN,Asia Pacific,Aerospace OEM,NT90,1990000,Active
+C200120,Bluewater Water Inc.,CA,Americas,Data Center,NT60,2070000,Active
+C200121,Unified Data Systems Ltda.,BR,AMER,Distributor,NT60,1940000,Active
+C200122,Granite Energy Ltd.,CA,Americas,Industrial OEM,NT90,1750000,Active
+C200123,Pioneer Power Corp.,US,North America,Utility,NT60,2550000,Active
+C200124,Thames Motors Ltd.,IE,EMEA,Utility,NT30,800000,Active
+C200125,Precision Distribution Ltd.,GB,Europe,Distributor,NT60,2310000,Active
+C200126,Thames Marine LLC,US,Americas,Industrial OEM,NT90,1770000,Active
+C200127,Rhein Construction Ltda.,BR,Americas,Commercial Building,NT90,1160000,Active
+C200128,Northstar Motors Ltd.,IE,EMEA,Industrial OEM,NT45,770000,Active
+C200129,Sterling Rail Ltda.,BR,Americas,Commercial Building,NT90,240000,Active
+C200130,"Precision Rail Co., Ltd.",CN,APAC,Commercial Building,NT30,390000,Active
+C200900,Allied Transit Limited,GB,EMEA,Automotive OEM,NT30,1240000,Active
+C200901,NORTHSTAR HYPERSCALE PVT LTD,IN,APAC,Automotive OEM,NT30,780000,Active
+C200902,PIONEER POWER CORP.,US,Americas,Utility,NT60,2550000,Active
+C200903,"Rhein Power Co., Limited",CN,APAC,Commercial Building,NT30,1350000,Active

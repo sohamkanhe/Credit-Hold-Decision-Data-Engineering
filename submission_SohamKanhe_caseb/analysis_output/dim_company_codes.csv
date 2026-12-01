@@ -1,0 +1,11 @@
+company_code,entity_name,country,local_currency,segment,region,source_erp,load_timestamp
+US01,Electrical Americas - US Operations,US,USD,Electrical Americas,Americas,SAP,2026-12-01 10:17:07
+CA01,Electrical Americas - Canada,CA,CAD,Electrical Americas,Americas,SAP,2026-12-01 10:17:07
+IE01,Electrical Global - Ireland,IE,EUR,Electrical Global,EMEA,SAP,2026-12-01 10:17:07
+IN01,Electrical Global - India,IN,INR,Electrical Global,APAC,SAP,2026-12-01 10:17:07
+CN01,Electrical Global - China,CN,CNY,Electrical Global,APAC,SAP,2026-12-01 10:17:07
+US02,Aerospace - US,US,USD,Aerospace,Americas,ORACLE,2026-12-01 10:17:07
+GB01,Aerospace - United Kingdom,GB,GBP,Aerospace,EMEA,ORACLE,2026-12-01 10:17:07
+MX01,Vehicle - Mexico,MX,MXN,Vehicle,Americas,ORACLE,2026-12-01 10:17:07
+BR01,Vehicle - Brazil,BR,BRL,Vehicle,Americas,ORACLE,2026-12-01 10:17:07
+DE01,eMobility - Germany,DE,EUR,eMobility,EMEA,SAP,2026-12-01 10:17:07

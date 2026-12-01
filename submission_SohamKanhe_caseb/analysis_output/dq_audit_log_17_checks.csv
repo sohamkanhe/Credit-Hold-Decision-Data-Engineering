@@ -1,0 +1,18 @@
+problem_no,issue,table,records_affected,usd_impact,treatment
+#1,"Inverted FX rate (> 10x median, e.g., INR 2026-04 = 73.828)",fx_rates,1,0.0,Dynamically inverted via 1 / avg_rate
+#2,"Duplicate FX rate month (e.g., EUR 2026-03)",fx_rates,1,0.0,"Averaged duplicate (currency, rate_month) rows"
+#3,"Missing FX rate row (e.g., BRL 2026-05)",fx_rates,1,0.0,Cartesian grid + linear interpolation
+#4,Inconsistent region labels,customer_master / company_codes,10,0.0,Regex normalized to Americas / EMEA / APAC; company_codes.region authoritative
+#5,Blank payment_terms in customer_master,customer_master,8,0.0,Flagged MISSING_PAYMENT_TERMS; fallback NT30 when imputing due_date
+#6,Negative credit_limit_usd in customer_master,customer_master,2,0.0,Flagged NEGATIVE_CREDIT_LIMIT for master-data review
+#7,"Duplicate customer profiles (e.g., C200900-C200903)",customer_master,4,0.0,Collapsed via normalized name + country + segment to canonical customer_id
+#8,Mixed date formats (DD/MM/YYYY vs YYYY-MM-DD),ar_invoices,557,0.0,"Inferred per company_code: {'BR01': '%Y-%m-%d', 'CA01': '%Y-%m-%d', 'CN01': '%Y-%m-%d', 'DE01': '%Y-%m-%d', 'GB01': '%d/%m/%Y', 'IE01': '%Y-%m-%d', 'IN01': '%d/%m/%Y', 'MX01': '%Y-%m-%d', 'US01': '%Y-%m-%d', 'US02': '%Y-%m-%d'}"
+#9,Exact duplicate invoice_no rows,ar_invoices,20,605864.19,Dropped exact dupes (3450 -> 3430) + PK guard
+#10,Blank due_date values,ar_invoices,40,868709.22,Imputed invoice_date + payment_terms (fallback NT30)
+#11,Orphan customer_id not in customer_master,ar_invoices,6,58767.01,Retained via left join; fell back to company_codes.country
+#12,Comma-formatted numeric strings in ar_invoices,ar_invoices,1084,0.0,Stripped commas before float64 conversion
+#13,Exact duplicate receipt_id rows,cash_receipts,12,439637.01,Dropped exact dupes (2700 -> 2688) + PK guard
+#14,"Future typo year in receipt_date (e.g., 2062 -> 2026)",cash_receipts,3,24349.36,Swapped last 2 year digits & validated <= cutoff
+#15,Truncated applied_invoice_no (missing from ar_invoices),cash_receipts,6,166884.73,Held out of Open AR (auto_linked=0)
+#16,Customer ID mismatch (Receipt vs. Invoice post-dedup),cash_receipts,4,37520.75,26 dup-ID mismatches resolved via #7; remaining flagged
+#17,Unapplied cash (blank applied_invoice_no <= cutoff),cash_receipts,25,217044.34,Excluded from Open AR; converted at receipt-month FX
